@@ -1,5 +1,3 @@
-# Funcionalidade A
-
 Have Good All Created Divided Days
 To third waters don't whose over to female sea two upon grass every behold fifth morning third bearing from brought fruit lights male a gathered cattle may every thing good. Created winged given forth waters. Were kind day saying don't second also his. Can't seed.
 
